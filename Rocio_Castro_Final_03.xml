@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<european_championship>
+  <teams>
+    <team country="Germany">
+      <coach name="Julian Nagelsmann" bdate="1987-07-23"/>
+      <players>
+        <player name="Florian Wirtz" bdate="2003-05-04" club="Leverkusen" clubcountry="D"/>
+        <player name="Kai Havertz" bdate="1999-06-11" club="Arsenal" clubcountry="ENG"/>
+        <player name="Jamal Musiala" bdate="2003-02-26" club="Bayern" clubcountry="D"/>
+        <player name="Ilkay Gündogan" bdate="1990-10-24" club="Barcelona" clubcountry="E"/>
+        <player name="Antonio Rüdiger" bdate="1993-03-03" club="Real Madrid" clubcountry="E"/>
+        <player name="Leroy Sane" bdate="1996-01-11" club="Bayern" clubcountry="D"/>
+        <player name="Niclas Füllkrug" bdate="1993-02-09" club="Dortmund" clubcountry="D"/>
+        <player name="Emre Can" bdate="1994-01-12" club="Dortmund" clubcountry="D"/>
+        <player name="Toni Kroos" bdate="1990-01-04" club="Real Madrid" clubcountry="E"/>
+        <player name="Joshua Kimmich" bdate="1995-02-08" club="Bayern" clubcountry="D"/>
+        <player name="Thomas Müller" bdate="1989-09-13" club="Bayern" clubcountry="D"/>
+        <player name="Manuel Neuer" bdate="1986-03-27" club="Bayern" clubcountry="D"/>
+        <player name="Marc Andre ter Stegen" bdate="1992-04-30" club="Barcelona" clubcountry="E"/>
+        <player name="Deniz Undav" bdate="1996-07-19" club="Stuttgart" clubcountry="D"/>
+        <player name="Chris Führich" bdate="1998-01-09" club="Stuttgart" clubcountry="D"/>
+      </players>
+    </team>
+    <team country="Spain">
+      <coach name="Luis de la Fuente" bdate="1961-06-21"/>
+      <players>
+        <player name="Mikel Merino" bdate="1996-06-22" club="San Sebastian" clubcountry="E"/>
+        <player name="Mikel Oyarzabal" bdate="1997-04-21" club="San Sebastian" clubcountry="E"/>
+        <player name="Dani Olmo" bdate="1998-05-07" club="Leipzig" clubcountry="D"/>
+        <player name="Pedro Lopez" bdate="2002-11-25" club="Barcelona" clubcountry="E"/>
+        <player name="Nico Williams" bdate="2002-07-12" club="Bilbao" clubcountry="E"/>
+        <player name="Lamine Yamal" bdate="2007-07-13" club="Barcelona" clubcountry="E"/>
+      </players>
+    </team>
+    <team country="Scotland">
+      <players>
+        <player name="Ryan Porteous" bdate="1999-03-25" club="Watford" clubcountry="ENG"/>
+      </players>
+    </team>
+    <team country="Switzerland">
+      <players>
+        <player name="Dan Ndoye" bdate="2000-10-15" club="Bologna" clubcountry="I"/>
+      </players>
+    </team>
+    <team country="Denmark">
+      <players>
+        <player name="Joachim Andersen" bdate="1996-05-31" club="Crystal Palace" clubcountry="ENG"/>
+      </players>
+    </team>
+
+  </teams>
+  
+  <matches>
+    <match type="group" date="2024-06-14" city="Munich" team1="Germany" team2="Scotland" result="5:1">
+      <beginningFormation team="Germany">
+        <player name="Manuel Neuer"/>
+        <player name="Joshua Kimmich"/>
+        <player name="Antonio Rüdiger"/>
+        <player name="Toni Kroos"/>
+        <player name="Ilkay Gündogan"/>
+        <player name="Jamal Musiala"/>
+        <player name="Kai Havertz"/>
+        <player name="Florian Wirtz"/>
+      </beginningFormation>
+      <beginningFormation team="Scotland">
+        <player name="Ryan Porteous"/>
+      </beginningFormation>
+      <events>
+        <event minute="10" type="goal">
+          <player name="Florian Wirtz" action="scores"/>
+          <player name="Joshua Kimmich" action="assists"/>
+          <player name="Toni Kroos" action="passes"/>
+        </event>
+        <event minute="19" type="goal">
+          <player name="Jamal Musiala" action="scores"/>
+          <player name="Kai Havertz" action="assists"/>
+        </event>
+        <event minute="42" type="foul">
+          <player name="Ryan Porteous" action="fouls"/>
+          <player name="Ilkay Gündogan" action="fouled"/>
+        </event>
+        <event minute="44" type="penalty">
+          <player name="Kai Havertz" action="scores"/>
+          <player name="Ryan Porteous" action="red_card"/>
+        </event>
+        <event minute="63" type="substitution">
+          <player name="Kai Havertz" action="out"/>
+          <player name="Niclas Füllkrug" action="in"/>
+        </event>
+        <event minute="63" type="substitution">
+          <player name="Florian Wirtz" action="out"/>
+          <player name="Leroy Sane" action="in"/>
+        </event>
+        <event minute="68" type="goal">
+          <player name="Niclas Füllkrug" action="scores"/>
+          <player name="Jamal Musiala" action="assists"/>
+        </event>
+        <event minute="74" type="substitution">
+          <player name="Jamal Musiala" action="out"/>
+          <player name="Thomas Müller" action="in"/>
+        </event>
+        <event minute="76" type="goal" valid="no">
+          <player name="Thomas Müller" action="scores"/>
+        </event>
+        <event minute="80" type="substitution">
+          <player name="Toni Kroos" action="out"/>
+          <player name="Emre Can" action="in"/>
+        </event>
+        <event minute="87" type="own_goal">
+          <player name="Antonio Rüdiger" action="scores"/>
+        </event>
+        <event minute="90" type="goal">
+          <player name="Emre Can" action="scores"/>
+          <player name="Thomas Müller" action="assists"/>
+        </event>
+        <event minute="90" type="final_whistle"/>
+      </events>
+    </match>
+    <match type="quarterfinal" date="2024-07-05" city="Stuttgart" team1="Germany" team2="Spain" result="1:2">
+      <beginningFormation team="Germany">
+        <player name="Manuel Neuer"/>
+        <player name="Joshua Kimmich"/>
+        <player name="Antonio Rüdiger"/>
+        <player name="Toni Kroos"/>
+        <player name="Ilkay Gündogan"/>
+        <player name="Jamal Musiala"/>
+        <player name="Kai Havertz"/>
+        <player name="Leroy Sane"/>
+      </beginningFormation>
+      <beginningFormation team="Spain">
+        <player name="Pedro Lopez"/>
+        <player name="Nico Williams"/>
+        <player name="Lamine Yamal"/>
+      </beginningFormation>
+      <events>
+        <event minute="8" type="substitution">
+          <player name="Pedro Lopez" action="out"/>
+          <player name="Dani Olmo" action="in"/>
+        </event>
+        <event minute="13" type="yellow_card">
+          <player name="Antonio Rüdiger" action="fouls"/>
+          <player name="Dani Olmo" action="fouled"/>
+        </event>
+        <event minute="51" type="goal">
+          <player name="Dani Olmo" action="scores"/>
+        </event>
+        <event minute="57" type="substitution">
+          <player name="Ilkay Gündogan" action="out"/>
+          <player name="Niclas Füllkrug" action="in"/>
+        </event>
+        <event minute="58" type="substitution">
+          <player name="Leroy Sane" action="out"/>
+          <player name="Florian Wirtz" action="in"/>
+        </event>
+        <event minute="65" type="goal">
+          <player name="Jamal Musiala" action="scores"/>
+          <player name="Florian Wirtz" action="assists"/>
+        </event>
+        <event minute="78" type="goal">
+          <player name="Lamine Yamal" action="scores"/>
+          <player name="Nico Williams" action="assists"/>
+        </event>
+        <event minute="90" type="final_whistle"/>
+      </events>
+    </match>
+  </matches>
+</european_championship>

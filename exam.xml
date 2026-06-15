@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE put-name-here SYSTEM "exam.dtd">
+
+to be extended here
+
+  ### person elements to complete (if needed) and to use
+
+  <coach name="Julian Nagelsmann" bdate="23.7.1987"/>
+  <coach name="Luis de la Fuente" bdate="21.6.1961"/>
+
+  Sample Players of the German team:
+  <player name="Florian Wirtz" bdate="4.5.2003" club="Leverkusen" clubcountry="D"/>
+  <player name="Kai Havertz" bdate="11.6.1999" club="Arsenal" clubcountry="ENG"/>
+  <player name="Jamal Musiala" bdate="26.2.2003" club="Bayern" clubcountry="D"/>
+  <player name="Ilkay Gündogan" bdate="24.10.1990" club="Barcelona" clubcountry="E"/>
+  <player name="Antonio Rüdiger" bdate="3.3.1993" club="Real Madrid" clubcountry="E"/>
+  <player name="Leroy Sane" bdate="11.1.1996" club="Bayern" clubcountry="D"/>
+  <player name="Niclas Füllkrug" bdate="9.2.1993" club="Dortmund" clubcountry="D"/>
+  <player name="Emre Can" bdate="12.1.1994" club="Dortmund" clubcountry="D"/>
+  <player name="Toni Kroos" bdate="4.1.1990" club="Real Madrid" clubcountry="E"/>
+  <player name="Joshua Kimmich" bdate="8.2.1995" club="Bayern" clubcountry="D"/>
+  <player name="Thomas Müller" bdate="13.9.1989)" club="Bayern" clubcountry="D"/>
+  <player name="Manuel Neuer" bdate="27.3.1986)" club="Bayern" clubcountry="D"/>
+  <player name="Marc Andre ter Stegen" bdate="30.4.1992" club="Barcelona" clubcountry="E"/>
+  <player name="Deniz Undav" bdate="19.7.1996" club="Stuttgart" clubcountry="D"/>
+  <player name="Chris Führich" bdate="9.1.1998" club="Stuttgart" clubcountry="D"/>
+
+  Sample Players of the Spanish team:
+  <player name="Mikel Merino" bdate="22.6.1996" club="San Sebastian" clubcountry="E"/>
+  <player name="Mikel Oyarzabal" bdate="21.4.1997" club="San Sebastian" clubcountry="E"/>
+  <player name="Dani Olmo" bdate="7.5.1998" club="Leipzig" clubcountry="D"/>
+  <player name="Pedro Lopez" bdate="25.11.2002" club="Barcelona" clubcountry="E"/>
+  <player name="Nico Williams" bdate="12.7.2002" club="Bilbao" clubcountry="E"/>
+  <player name="Lamine Yamal" bdate="13.7.2007" club="Barcelona" clubcountry="E"/>
+
+  Sample Player of the Scottish team:
+  <player name="Ryan Porteous" bdate="25.3.1999" club="Watford" clubcountry="ENG"/>
+
+  Sample Player of the Swiss team:
+  <player name="Dan Ndoye" bdate="15.10.2000" club="Bologna" clubcountry="I"/>
+
+  Sample Player of the Danish team:
+  <player name="Joachim Andersen" bdate="31.5.1996" club="Crystal Palace" clubcountry="ENG"/>
+
+  ### Sample fulltext events of the match Germany vs. Scotland: ###
+
+  <event> minute 10: Kroos passes to the right to Kimmich, pass to Wirtz, who scores the 1:0 for Germany.</event>
+  <event> minute 19: Goal by Musiala for Germany. The pass came from Havertz.</event>
+  <event> minute 42: Foul by Porteous in the penalty area against Gündogan.</event>
+  <event> minute 44: Decision to have a penalty for Germany. And red card against Porteous.</event>
+  <event> minute 44: Havertz executes the penalty and scores the 3:0.</event>
+  <event> minute 63: Havertz is substituted by Füllkrug.</event>
+  <event> minute 63: Wirtz is substituted by Sane.</event>
+  <event> minute 68: Pass by Musiala into the middle, Gündogan misses it,
+    goal by Füllkrug for Germany.</event>
+  <event> minute 74: Musiala is substituted by Müller.</event>
+  <event> minute 76: Goal by Müller, but it was offside (so it does not count).</event>
+  <event> minute 80: Kroos is substituted by Can.</event>
+  <event> minute 87: Goal for Scotland: Own goal by Rüdiger who in a defending action
+    pushes the ball with his head into the German goal to the 4:1</event>
+  <event> minute 90: Can stands free in the middle, pass from Müller, goal by Can for Germany.</event>
+  <event> minute 90: Final whistle. Germany wins 5:1 against Scotland.</event>
+
+  Sample events of the match Germany vs. Hungary:
+  <event> minute 22: Muddle in the Hungarian penalty zone, goal by Musiala for Germany.</event>
+  <event> minute 27: yellow card for Rüdiger for complaining too much.</event>
+  <event> minute 58: Havertz is substituted by Füllkrug.</event>
+  <event> minute 58: Wirtz is substituted by Sane.</event>
+  <event> minute 67: Goal by Gündogan for Germany.</event>
+  <event> minute 74: Musiala is substituted by Führich.</event>
+  <event> minute 84: Gündogan is substituted by Undav.</event>
+  <event> minute 90: Final whistle. Germany wins 2:0 against Hungary.</event>
+  Sample events of the match Switzerland vs. Germany:
+  <event> minute 28: Goal by Ndoye for Switzerland.</event>
+  <event> minute 76: Musiala is substituted by Füllkrug.</event>
+  <event> minute 76: Wirtz is substituted by Sane.</event>
+  <event> minute 90: Goal by Füllkrug for Germany.</event>
+  <event> minute 90: Final whistle. 1:1 draw between Switzerland and Germany.</event>
+
+  Sample events of the match Denmark vs. Germany:
+  <event> minute 52: Andersen played the ball with his arm in the German penalty area.</event>
+  <event> minute 53: Havertz executes the penalty and scores the 1:0.</event>
+  <event> minute 64: Gündogan is substituted by Füllkrug.</event>
+  <event> minute 68: Goal by Musiala for Germany.</event>
+  <event> minute 74: Musiala is substituted by Wirtz.</event>
+  <event> minute 90: Final whistle. Germany wins 2:0 against Denmark.</event>
+
+  Sample events of the (in the exam setting still ongoing) match Spain vs. Germany:
+
+  <event> minute 8: Lopez is substituted by Olmo.</event>
+  <event> minute 13: yellow card for Rüdiger after fouling Olmo.</event>
+  <event> minute 58: Sane is replaced by Wirtz.</event>
+  <event> minute 51: Goal by Olmo for Spain.</event>
+  <event> minute 57: Gündogan is substituted by Füllkrug.</event>
+  <event> minute 67: yellow card for Kroos after fouling Olmo.</event>
+  <event> minute 80: Williams is substituted by Merino.</event>
+  <event> minute 89: Kimmich lays off by head to Wirtz, who takes the
+  ball directly and hits it against the left inside post, from where
+  it bounces into goal to the 1:1.</event>
+  <event> minute 90: after a short break, there will be 2x 15 minutes overtime.</event>
+
+  The text for the event that has later to be inserted in the UPDATE
+  Exercise for the 119th minute:
+
+  <event> minute 119: Olmo serves the ball on Merino's head in the
+  German penalty area, no German defender is there, and Merino heads
+  the ball into the German goal. 2:1 for Spain!</event>
+
