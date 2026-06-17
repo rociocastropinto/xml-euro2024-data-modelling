@@ -60,7 +60,7 @@ The exercise covers Germany's group stage matches against Scotland (5:1), Hungar
 ## Course Context
 
 **Course:** XML and Data Modelling  
-**Programme:** M.A. Digital Humanities (Computational Social Sciences)  
+**Programme:** M.A. Digital Humanities 
 **Institution:** Georg-Augustus-Universität Göttingen  
 **Semester:** SoSe 2024
 
@@ -68,7 +68,6 @@ The exercise covers Germany's group stage matches against Scotland (5:1), Hungar
 
 ## Author
 
-**Rocío Castro Pinto**  
-M.A. Digital Humanities (Computational Social Sciences)  
+**Rocio Castro Pinto**  
+M.A. Digital Humanities 
 Georg-Augustus-Universität Göttingen  
-[linkedin.com/in/rociocastropinto](https://linkedin.com/in/rociocastropinto)
